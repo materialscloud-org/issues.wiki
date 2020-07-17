@@ -27,6 +27,7 @@ We support any single-container application using:
     * Preferably, serve your app on port `5000` (see below)
 
 Note: [Binder](https://mybinder.org/) applications are currently not supported out-of-the-box, but adding support for a heroku buildpack typically amounts to adding a one-line [Procfile](https://devcenter.heroku.com/articles/procfile#the-web-process-type) to the repository.
+  * Voilà example: `web: voila start.ipynb --VoilaConfiguration.file_whitelist="['.ipynb']"`
 
 
 In order to build your application, you may want to consider the following frameworks:
