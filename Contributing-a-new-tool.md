@@ -38,6 +38,23 @@ In order to build your application, you may want to consider the following frame
  1. [panel](https://github.com/holoviz/panel): a dashboarding app solution for python from the [bokeh](https://bokeh.pydata.org/) ecosystem
  1. ...
 
+### SSH configuration
+
+As part of the contribution form, you have sent us a public SSH key, which will allow you to deploy & inspect your app.
+Let's call the key pair `id_rsa` and `id_rsa.pub`, and your app `myapp`.
+
+Add the following to your `~/.ssh/config` file:
+```
+Host matcloud.xyz materialscloud.io
+  Hostname %h
+  IdentityFile ~/.ssh/id_rsa
+```
+After this, you should be able to query the version of the dokku platform:
+```
+$ ssh -t dokku@matcloud.xyz version
+dokku version 0.21.1
+```
+
 ### Deployment
 
 In the git repository containing your application, run:
