@@ -23,11 +23,11 @@ We use the [dokku](http://dokku.viewdocs.io/dokku/) platform to host tools in do
 We support any single-container application using:
 
  1. [heroku buildpacks](https://devcenter.heroku.com/articles/getting-started-with-python?singlepage=true#prepare-the-app)
+    * [Voilà example](https://voila.readthedocs.io/en/stable/deploy.html?highlight=render#deployment-on-heroku)
  1. Dockerfiles
     * Preferably, serve your app on port `5000` (see below)
 
 Note: [Binder](https://mybinder.org/) applications are currently not supported out-of-the-box, but adding support for a heroku buildpack typically amounts to adding a one-line [Procfile](https://devcenter.heroku.com/articles/procfile#the-web-process-type) to the repository.
-  * Voilà example: `web: voila start.ipynb --VoilaConfiguration.file_whitelist="['.ipynb']"`
 
 
 In order to build your application, you may want to consider the following frameworks:
