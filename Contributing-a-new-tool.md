@@ -49,6 +49,8 @@ Host matcloud.xyz materialscloud.io
   Hostname %h
   IdentityFile ~/.ssh/id_rsa
 ```
+`matcloud.xyz` is the *development platform*  and `materialscloud.io` is the *production platform*.
+
 After this, you should be able to query the version of the dokku platform:
 ```
 $ ssh -t dokku@matcloud.xyz version
