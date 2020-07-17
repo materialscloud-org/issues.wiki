@@ -48,8 +48,8 @@ That's it! Read the logs for instructions on how to access your app.
 
 For `Dockerfile`s that don't serve the app on port `5000`, you will also need to specify the port mapping using:
 
- 1. `ssh -t dokku@matcloud.xyz proxy:ports-set http:80:80`
- 1. `ssh -t dokku@matcloud.xyz proxy:ports-set https:443:80`
+ 1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp http:80:80`
+ 1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp https:443:80`
 
 
 ### Resource limits
