@@ -1,4 +1,4 @@
 Welcome to the issues wiki!
 
 
- * [[Contributing new tools]]
+ * [[Contributing a new tool|new-tool]]
