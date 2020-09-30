@@ -79,10 +79,10 @@ In the git repository containing your application, run:
 
 That's it! Read the logs for instructions on how to access your app.
 
-For `Dockerfile`s that don't serve the app on port `5000`, you will also need to specify the port mapping using:
+If your app is served on a port different from `5000`, e.g. `8000`, you will need to specify the port mapping using:
 
- 1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp http:80:80`
- 1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp https:443:80`
+ 1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp http:80:8000` (for http)
+ 1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp https:443:8000` (for https, only on the production instance)
 
 Other useful commands:
 
