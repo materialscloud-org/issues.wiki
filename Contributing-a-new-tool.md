@@ -18,14 +18,16 @@
    
 ### Supported technologies
 
-We use the [dokku](http://dokku.viewdocs.io/dokku/) platform to host tools in docker containers.
+We use the [dokku](http://dokku.viewdocs.io/dokku/) platform, which enables you to deploy your tool from a git repository directly to a docker container on the platform, made available via a subdomain `appname.materialscloud.io`.
 
 We support any single-container application using:
 
  1. [heroku buildpacks](https://devcenter.heroku.com/articles/getting-started-with-python?singlepage=true#prepare-the-app)
-    * [Voilà example](https://voila.readthedocs.io/en/stable/deploy.html?highlight=render#deployment-on-heroku)
+    * You may need to add a `Procfile` to your repository  
+      [Voilà example](https://voila.readthedocs.io/en/stable/deploy.html?highlight=render#deployment-on-heroku)
  1. Dockerfiles
-    * Preferably, serve your app on port `5000` (see below)
+    * No changes to the repository needed if the app is served at port `5000`.  
+      In order to configure port forwarding in dokku, see the Deployment section below.
 
 Note: [Binder](https://mybinder.org/) applications are currently not supported out-of-the-box, but adding support for a heroku buildpack typically amounts to adding a one-line [Procfile](https://devcenter.heroku.com/articles/procfile#the-web-process-type) to the repository.
 
