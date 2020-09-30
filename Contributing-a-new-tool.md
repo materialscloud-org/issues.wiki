@@ -18,7 +18,7 @@
    
 ### Supported technologies
 
-We use the [dokku](http://dokku.viewdocs.io/dokku/) platform, which enables you to deploy your tool from a git repository directly to a docker container on the platform, made available via a subdomain `appname.materialscloud.io`.
+We use the [dokku](http://dokku.viewdocs.io/dokku/) platform, which enables you to deploy your tool from a git repository directly to a docker container on the platform, made available via a subdomain `myapp.materialscloud.io`.
 
 We support any single-container application using:
 
