@@ -15,6 +15,17 @@
       your tool may be removed from the platform
 
 ## Technical documentation
+
+### Resource limits
+Targets:
+ * Computations should run below 5 seconds for most inputs.
+ * Limit input options in order to keep the runtime under 1 minute.
+   If your app needs to run longer, please explain in the contribution form.
+ * Keep peak memory consumption below 4GB
+
+Hard limits:
+ * <4 CPUs
+ * <8GB RAM
    
 ### Supported technologies
 
@@ -77,14 +88,3 @@ Other useful commands:
 
  1. View logs: `ssh -t dokku@matcloud.xyz logs myapp`
  1. Enter container: `ssh -t dokku@matcloud.xyz enter myapp`
-
-### Resource limits
-Targets:
- * Computations should run below 5 seconds for most inputs.
- * Limit input options in order to keep the runtime under 1 minute.
-   If your app needs to run longer, please explain in the contribution form.
- * Keep peak memory consumption below 4GB
-
-Hard limits:
- * <4 CPUs
- * <8GB RAM
