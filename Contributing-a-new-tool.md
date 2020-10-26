@@ -82,7 +82,7 @@ That's it! Read the logs for instructions on how to access your app.
 If your app is served on a port different from `5000`, e.g. `8000`, you will need to specify the port mapping using:
 
  1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp http:80:8000` (for http)
- 1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp https:443:8000` (for https, only on the production instance)
+ 1. `ssh -t dokku@matcloud.xyz proxy:ports-set myapp https:443:8000` (for https - you need to do both since http will redirect to https)
 
 Other useful commands:
 
