@@ -4,7 +4,11 @@ On db / dev-db:
 sudo vim /etc/postgresql/10/main/postgresql.conf
 ```
 
-Increase connection limit to XXX.
+Increase connection limit to XXX (`max_connections`).
+
+```shell
+sudo service postgresql restart
+```
 
 On aiida-dev / dev-aiida-dev:
 
