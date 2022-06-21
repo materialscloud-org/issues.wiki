@@ -45,3 +45,5 @@ If your app is served on a different port, e.g. `8000`, specify the port mapping
  1. Enter container: `ssh -t dokku@matcloud.xyz enter myapp`
  1. Check port mapping of your app: `ssh -t dokku@matcloud.xyz proxy:report myapp`
  1. Restart the app: `ssh -t dokku@matcloud.xyz ps:restart myapp`
+
+Replace `dokku@matcloud.xyz` with `dokku@materialscloud.io` to check the production version of the app.
