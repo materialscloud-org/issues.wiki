@@ -45,6 +45,6 @@ If your app is served on a different port, e.g. `8000`, specify the port mapping
  1. Enter container: `ssh -t dokku@matcloud.xyz enter myapp`
  1. Check port mapping of your app: `ssh -t dokku@matcloud.xyz proxy:report myapp`
  1. Restart the app: `ssh -t dokku@matcloud.xyz ps:restart myapp`
- 1. Set environment variable: `dokku config:set myapp ENV=prod COMPILE_ASSETS=1`
+ 1. Set environment variable: `ssh -t dokku@matcloud.xyz config:set myapp ENV=prod COMPILE_ASSETS=1`
 
 Replace `dokku@matcloud.xyz` with `dokku@materialscloud.io` to check the production version of the app.
